@@ -146,3 +146,21 @@ Keeps changes but removes commit.
 git remote -v
 ```
 Shows configured remote repositories.
+
+## Beginner Checklist
+
+### First Steps
+- [ ] Install Git on your computer
+- [ ] Configure your name and email
+- [ ] Create a GitHub account
+- [ ] Practice basic commands in a test repository
+- [ ] Make your first commit with a clear message
+
+### Daily Workflow
+- [ ] Pull latest changes before starting work
+- [ ] Create a new branch for your feature
+- [ ] Make small, focused commits
+- [ ] Push your branch regularly
+- [ ] Create a pull request when ready
+- [ ] Merge after review
+- [ ] Delete your feature branch
